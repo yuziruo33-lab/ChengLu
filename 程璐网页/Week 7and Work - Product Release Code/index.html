@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Cinematic game reveal microsite boilerplate for story-driven reveals and media-heavy presentations." />
+    <meta name="theme-color" content="#0e0e0f" />
+
+    <!-- Open Graph / Twitter for rich link previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="程璐" />
+    <meta property="og:description" content="Cinematic reveal microsite boilerplate." />
+    <meta property="og:image" content="assets/images/social-share.jpg" />
+    <meta property="og:url" content="https://example.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon optional; removed to avoid 404 until provided -->
+  <!-- <link rel="icon" href="assets/images/favicon.png" /> -->
+
+    <!-- Fonts: Display + Sans (Anton + Inter as open-source stand-ins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/styles/main.css" />
+    <title>程璐 — Cinematic Reveal</title>
+  </head>
+  <body>
+  <!-- Accessibility: keyboard users can jump to main content -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress-top" id="progressTop" aria-hidden="true"></div>
+    <div class="fx-noise" aria-hidden="true"></div>
+    <div class="fx-letterbox" id="fxLetterbox" aria-hidden="true"></div>
+
+    <!-- Fixed header with logo and primary nav -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="#hero" aria-label="Homepage">
+          <!-- Logo mark and wordmark -->
+          <span class="logo-mark">GT</span>
+          <span class="logo-text">Yu Ziruo</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <!-- Use relative links so the site works when opened from the filesystem without a server -->
+          <a class="btn btn--ghost" href="pages/story.html">Story</a>
+          <a class="btn btn--ghost" href="pages/characters/index.html">People</a>
+          <a class="btn btn--ghost" href="pages/locations/index.html">Places</a>
+          <a class="btn btn--ghost" href="pages/things/index.html">Things</a>
+          <a class="btn btn--ghost" href="pages/trailers.html">Media</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- HERO: full-bleed image with overlaid title and Play -->
+      <section id="hero" class="hero" aria-label="Hero">
+        <div class="hero__media">
+          <!-- Change the hero background image here -->
+          <div class="hero__bg" style="background-image:url('assets/images/截屏2025-12-24 23.23.51.png');"></div>
+        </div>
+        <div class="hero__overlay container">
+          <h1 class="hero__title reveal" id="gameTitle">程璐</h1>
+          <p class="hero__tagline reveal" id="releaseLine">湖滨校花</p>
+          <!-- Play button lives in the overlay so it never overlaps the title on small/large screens -->
+          <button class="hero__play" id="heroPlay" aria-label="Play trailer">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+          <div class="hero__ctas reveal">
+            <a class="btn" href="pages/story.html">Enter the Story</a>
+            <a class="btn btn--secondary" href="pages/trailers.html">See All Media</a>
+          </div>
+          <div class="platform-row reveal" aria-label="Platforms">
+            <span class="badge">Luuuuu2005</span>
+            <span class="badge">208569181@qq.com</span>
+            <span class="badge">喝了水就想袅袅</span>
+          </div>
+          <div class="hero__scroll-indicator" role="presentation" aria-hidden="true">
+            <span class="arrow-down"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- RELEASE DATE BAND: this text is hydrated from assets/scripts/config.js -->
+      <section class="release-band" aria-label="Release">
+        <div class="container release-band__inner">
+          <div class="release-band__date" id="releaseDateBand">漫漫前路亦灿灿</div>
+        </div>
+      </section>
+    </main>
+    
+        
+    <!-- Curated homepage sections (non one-pager) -->
+    <section class="section section--image-panels" aria-label="Featured">
+      <div class="container">
+        <h2 class="section__title reveal">Step Into The World</h2>
+        <div class="image-panels">
+          <div class="hero__bg" style="background-image:url('assets/images/1.jpg');"></div>
+          <a class="image-panel reveal" href="pages/story.html" style=>
+            <div class="image-panel__content">
+              <span class="pill">Story</span>
+              <strong>Enter the Narrative</strong>
+            </div>
+          </a>
+          <a class="image-panel reveal" href="pages/locations/index.html" style="background-image:url('assets/images/3.jpg');">
+            <div class="image-panel__content">
+              <span class="pill">Places</span>
+              <strong>Discover the Cities</strong>
+            </div>
+          </a>
+          <a class="image-panel reveal" href="pages/trailers.html" style="background-image:url('assets/images/3.jpg');">
+            <div class="image-panel__content">
+              <span class="pill">Media</span>
+              <strong>Watch the Trailers</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" aria-label="Latest Updates">
+      <div class="container">
+        <h2 class="section__title reveal">Latest Updates</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__image" style="background-image:url('assets/images/DSC01715.png');"></div>
+
+            <div class="card__body">
+              <h3 class="card__title">程璐的脚</h3>
+              <p class="card__text">：作为人体工程学的一部分，它长期承担着“站得住场、走得了流程、离场也体面”的基础功能，却被过度关注成了一种文化现象。</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__image" style="background-image:url('assets/images/975f213b7fd862df50f7caa19b84f519 2.png');"></div>
+            <div class="card__body">
+              <h3 class="card__title">俄罗斯大璐璐</h3>
+              <p class="card__text">一位仿佛自带冷空气与高纬度自信的俄罗斯美女，走进房间时常被误认为是气压变化导致的存在感上升。</p>
+            </div>
+          </article>
+          <article class="card reveal">
+           <div class="card__image" style="background-image:url('assets/images/DSC01766.png');"></div>
+            <div class="card__body">
+              <h3 class="card__title">璐里夫人</h3>
+              <p class="card__text">一名严谨而危险的化学家，擅长在实验室中制造反应，也同样擅长在对话中引发连锁效应。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Placeholder Studio</small>
+        <ul class="social">
+          <li><a href="#" aria-label="WeChat">WeChat</a></li>
+          <li><a href="#" aria-label="Bilibili">Bilibili</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Trailer Modal -->
+    <div class="modal" id="trailerModal" aria-hidden="true" role="dialog" aria-labelledby="trailerTitle">
+      <div class="modal__overlay" data-close-modal></div>
+      <div class="modal__dialog" role="document">
+        <button class="modal__close" aria-label="Close" data-close-modal>×</button>
+        <figure class="modal__media">
+          <video id="trailerVideo" class="trailer__video" controls poster="assets/images/trailer-poster.jpg">
+            <source src="assets/videos/Jackpot for One Mouse.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="modal__content">
+          <h3 id="trailerTitle">Trailer</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to top caret -->
+    <button id="backToTop" aria-label="Back to top" class="back-to-top" hidden>▲</button>
+
+    <!-- Config and scripts -->
+    <script src="assets/scripts/config.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="assets/scripts/main.js"></script>
+  </body>
+</html>
+      

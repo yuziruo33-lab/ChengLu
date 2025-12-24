@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e0e0f" />
+    <link rel="icon" href="/assets/images/favicon.png" />
+    <link rel="stylesheet" href="/assets/styles/main.css" />
+    <title>Your Game — Story</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+  <a class="logo" href="/index.html" aria-label="Homepage">
+          <span class="logo-mark">GT</span>
+          <span class="logo-text">Your Game</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a class="btn btn--ghost" href="/pages/trailers.html">Trailer</a>
+          <a class="btn btn--ghost" href="/pages/story.html">Story</a>
+          <a class="btn btn--ghost" href="/pages/characters/index.html">Characters</a>
+          <a class="btn btn--ghost" href="/pages/locations/index.html">Locations</a>
+          <a class="btn btn--ghost" href="/pages/trailers.html">Media</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- STORY HERO: layered parallax key art -->
+      <section class="story-hero section section--dark">
+        <div class="story-hero__bg" aria-hidden="true">
+          <div class="story-hero__layer" data-parallax data-parallax-speed="-0.1" style="background-image:url('/assets/images/story-layer-back.jpg')"></div>
+          <div class="story-hero__layer" data-parallax data-parallax-speed="0.15" style="background-image:url('/assets/images/story-layer-mid.jpg')"></div>
+          <div class="story-hero__layer" data-parallax data-parallax-speed="0.35" style="background-image:url('/assets/images/story-layer-front.png')"></div>
+        </div>
+        <div class="container story-hero__content">
+          <h1 class="hero__title">Story</h1>
+          <p class="hero__tagline">A scrollytelling layout with layered motion.</p>
+        </div>
+      </section>
+
+      <!-- CHAPTERS NAV: sticky progress & quick jumps -->
+      <div class="chapters">
+        <div class="container chapters__inner">
+          <ul class="chapters__list" role="tablist">
+            <li><a class="chapters__link" href="#chapter-1">Chapter 1</a></li>
+            <li><a class="chapters__link" href="#chapter-2">Chapter 2</a></li>
+            <li><a class="chapters__link" href="#chapter-3">Chapter 3</a></li>
+            <li><a class="chapters__link" href="#chapter-4">Chapter 4</a></li>
+          </ul>
+          <div class="chapters__progress" aria-hidden="true"><div class="chapters__progress-bar"></div></div>
+        </div>
+      </div>
+
+      <!-- BACKGROUND STACK: cross-fades per chapter -->
+      <div class="story-bg" aria-hidden="true">
+        <div class="story-bg__img is-active" data-id="bg-1" style="background-image:url('/assets/images/story-bg-1.jpg')"></div>
+        <div class="story-bg__img" data-id="bg-2" style="background-image:url('/assets/images/story-bg-2.jpg')"></div>
+        <div class="story-bg__img" data-id="bg-3" style="background-image:url('/assets/images/story-bg-3.jpg')"></div>
+        <div class="story-bg__img" data-id="bg-4" style="background-image:url('/assets/images/story-bg-4.jpg')"></div>
+      </div>
+
+      <!-- CHAPTERS: long-form story blocks -->
+      <section id="chapter-1" class="chapter section section--dark" data-bg="bg-1">
+        <div class="container grid grid--2">
+          <div>
+            <div class="chapter__eyebrow">Chapter 1</div>
+            <h2 class="chapter__title">Inciting Incident</h2>
+            <p class="chapter__text">Opening setup and the moment that sets everything in motion.</p>
+          </div>
+          <figure class="media-card">
+            <img src="/assets/images/ch-1.jpg" alt="Chapter 1" />
+            <figcaption>Scene Still</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="chapter-2" class="chapter section section--dark" data-bg="bg-2">
+        <div class="container grid grid--2">
+          <div>
+            <div class="chapter__eyebrow">Chapter 2</div>
+            <h2 class="chapter__title">Rising Stakes</h2>
+            <p class="chapter__text">Complications, allies, and enemies. The world expands.</p>
+          </div>
+          <figure class="media-card">
+            <img src="/assets/images/ch-2.jpg" alt="Chapter 2" />
+            <figcaption>Scene Still</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="chapter-3" class="chapter section section--dark" data-bg="bg-3">
+        <div class="container grid grid--2">
+          <div>
+            <div class="chapter__eyebrow">Chapter 3</div>
+            <h2 class="chapter__title">Point of No Return</h2>
+            <p class="chapter__text">Decisions that change everything.</p>
+          </div>
+          <figure class="media-card">
+            <img src="/assets/images/ch-3.jpg" alt="Chapter 3" />
+            <figcaption>Scene Still</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="chapter-4" class="chapter section section--dark" data-bg="bg-4">
+        <div class="container grid grid--2">
+          <div>
+            <div class="chapter__eyebrow">Chapter 4</div>
+            <h2 class="chapter__title">Climax</h2>
+            <p class="chapter__text">Confrontation and resolution.</p>
+          </div>
+          <figure class="media-card">
+            <img src="/assets/images/ch-4.jpg" alt="Chapter 4" />
+            <figcaption>Scene Still</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Placeholder Studio</small>
+        <ul class="social">
+          <li><a href="#" aria-label="WeChat">WeChat</a></li>
+          <li><a href="#" aria-label="Bilibili">Bilibili</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script defer src="/assets/scripts/main.js"></script>
+  </body>
+</html>

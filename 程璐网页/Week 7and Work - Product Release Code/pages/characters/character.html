@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/assets/images/favicon.png" />
+    <link rel="stylesheet" href="/assets/styles/main.css" />
+    <title>Character — Profile</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="/index.html#hero" aria-label="Homepage">
+          <span class="logo-mark">GT</span>
+          <span class="logo-text">Your Game</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a class="btn btn--ghost" href="/index.html#trailer">Trailer</a>
+          <a class="btn btn--ghost" href="/pages/story.html">Story</a>
+          <a class="btn btn--ghost" href="/pages/characters/index.html">Characters</a>
+          <a class="btn btn--ghost" href="/pages/locations/index.html">Locations</a>
+          <a class="btn btn--ghost" href="/pages/trailers.html">Media</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="section section--dark">
+        <div class="container grid grid--2">
+          <figure class="media-card reveal">
+            <img src="/assets/images/char-profile.jpg" alt="Character profile" />
+            <figcaption>Portrait</figcaption>
+          </figure>
+          <div>
+            <h1 class="section__title reveal">Character Name</h1>
+            <p class="reveal">Backstory and motivation.</p>
+            <p class="reveal">Signature quote, abilities, and relationships.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light">
+        <div class="container">
+          <h2 class="section__title reveal">Gallery</h2>
+          <div class="gallery">
+            <figure class="gallery__item reveal">
+              <img src="/assets/images/char-gallery-1.jpg" alt="Character moment 1" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="/assets/images/char-gallery-2.jpg" alt="Character moment 2" />
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Your Studio.</small>
+        <ul class="social">
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script defer src="/assets/scripts/main.js"></script>
+  </body>
+</html>
